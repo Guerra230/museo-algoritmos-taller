@@ -1,0 +1,67 @@
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+
+#galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+
+.exhibicion {
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin: 10px;
+    width: 20%;
+}
+
+
+.exhibicion img {
+    width: 100%;
+}
+
+
+h2::before {
+    content: "🖼️ ";
+}
+
+
+.boton-info {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+}
+
+.boton-info:active {
+    background-color: gray;
+}
+
+
+@media (max-width: 768px) {
+
+    #galeria {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    .exhibicion {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+}
